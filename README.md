@@ -6,6 +6,14 @@ Explore what methane target a country could set for 2030, and what it would cost
 **Made by:** Bex Horner, Ember
 **Source repo:** [bexhorner/methane-target-builder](https://github.com/bexhorner/methane-target-builder). This repo is the Ember Labs fork of it.
 
+## Owner
+
+| Role | Person |
+| :-- | :-- |
+| Owner | Bex Horner |
+| Backup | Carla Brown |
+| Team | Coal Mine Methane (CMM) |
+
 ## What it does
 
 - **Choose a country:** 95 countries, the ten biggest emitters first, and see where its methane comes from: coal, oil and gas, agriculture, waste and other sources.
