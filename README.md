@@ -75,3 +75,11 @@ Cookieless usage tracking with [Umami](https://umami.is): no cookies, no persona
 Only real visitor actions count: the tour changes the country and target itself to demonstrate, and those changes are ignored.
 
 **After a Sync fork:** check the two `<script>` lines are still in the `<head>` of `index.html`, and re-add them if needed. The comment above them marks them.
+
+## Disclosure of AI use
+
+> **Draft for the owner to confirm.** Edit the second line so it says what AI and people each did on this tool, copy the statement into the tool's methodology or info panel, then delete this note.
+
+**Disclosure of AI use**  
+Front-end designed with AI. Data and methodology curated and verified by humans.  
+As per Ember's AI use policy, responsibility for the quality and accuracy of the output lies with the author.
