@@ -35,7 +35,14 @@ All figures are **annual rates achievable by 2030** once measures are installed,
 
 Costs use the IEA's per-gigajoule figures. The methodology PDF (built into the page) explains the method in full.
 
-**Before wider promotion:** confirm the IEA's terms allow republishing their country-level abatement data in a public tool.
+### Licences
+
+- **IEA.** The free Global Methane Tracker database, 2026 edition, downloaded from the Data Explorer: emissions by country and segment, and the coal and oil and gas abatement cost curves. Published under **CC BY 4.0**, which allows reuse with credit. This is not the IEA Methane Abatement Model, which is a separate product.
+  Credit: IEA (2026), *Global Methane Tracker 2026*, iea.org/reports/global-methane-tracker-2026. Licence: CC BY 4.0.
+- **UNEP.** Sector abatement ratios and sector costs come from **Table 2.7** (pages 46 to 47), "Summary of changes in annual emissions and abatement costs in 2030 in scenarios NDCs and MAPs, MTFR, and MTFR low-cost relative CLE in 2030". Agriculture is 24 Mt of 157 Mt (15%), waste is 13 Mt of 81 Mt (16%), and energy is 94 Mt of 124 Mt (75.8%). The agriculture low-cost cost, US$2.5 bn for 17 Mt, is from the narrative on page 24. UNEP's terms allow reproduction in whole or in part for educational or non-profit purposes without special permission, provided the source is acknowledged.
+  Credit: UNEP (2025), *Global Methane Status Report*. ISBN 978-92-807-4240-4. doi.org/10.59117/20.500.11822/48921.
+
+The energy ratio used for the 28 countries with no IEA curve is **75.8%**, taken from Table 2.7. UNEP's narrative on page 43 rounds the same figure to 78%; the tool follows the table throughout.
 
 ## How it's built
 
@@ -86,8 +93,8 @@ Only real visitor actions count: the tour changes the country and target itself 
 
 ## Disclosure of AI use
 
-> **Draft for the owner to confirm.** Edit the second line so it says what AI and people each did on this tool, copy the statement into the tool's methodology or info panel, then delete this note.
+Analysts chose the data sources and set out what the tool had to do. AI drafted the calculation
+method and wrote the code. Analysts checked the method against the IEA and UNEP documentation.
 
-**Disclosure of AI use**  
-Front-end designed with AI. Data and methodology curated and verified by humans.  
-As per Ember's AI use policy, responsibility for the quality and accuracy of the output lies with the author.
+As per Ember's AI use policy, responsibility for the quality and accuracy of the output lies with
+the author.
